@@ -1,0 +1,8 @@
+choice	options	chosen	why	place in the paper
+how the decision problem is solved	the paper's formulas; a numerical solution	numerical (solver A) for every comparison, formulas (solver B) as a second opinion	the formulas alone would test the paper against itself; the paper does not say how its figures were computed	printed pages 5 to 6, 29 to 45
+grid of skill in solver A	any	2,000 steps from 0 to S-bar	accuracy judged by doubling the grid and by solver B, not by the authors' figures	not stated
+time step of the paths	any	0.01, fourth-order Runge-Kutta	same	not stated
+long-run output	output after a fixed long time; output where skill stops moving	where skill stops moving, reached from the starting skill	the paper defines it as the steady state; same limit	printed page 5
+starting skill in Figures 1, 3, 4 and 6	S-bar	S-bar	stated in the text and captions	printed pages 6 to 14
+percentage in Figure 6	relative to the worker's payoff with no AI, S-bar over the worker's discount rate	that one	the caption says percentage change from no AI	printed page 14
+random parameter sets for Proposition 1	any	200 sets; delta and kappa from 0.02 to 1, gamma from 0.05 to 3, S-bar from 0.5 to 5, drawn evenly in logs, seed 4813	wide ranges around the printed values	none, our addition

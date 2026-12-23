@@ -1,0 +1,270 @@
+panel	curve	x	value
+fig1	lifetime output change, %	0.2	0.00775
+fig1	lifetime output change, %	0.4	0.01549
+fig1	lifetime output change, %	0.6	0.02324
+fig1	lifetime output change, %	0.8	0.19131
+fig1	lifetime output change, %	0.9	0.86905
+fig1	lifetime output change, %	1.0	2.04554
+fig1	lifetime output change, %	1.1	3.72085
+fig1	lifetime output change, %	1.2	5.90386
+fig1	lifetime output change, %	1.4	11.75802
+fig1	lifetime output change, %	1.6	19.61683
+fig1	lifetime output change, %	1.8	29.47550
+fig1	lifetime output change, %	2.0	41.32653
+fig1	long-run output change, %	0.2	-0.00285
+fig1	long-run output change, %	0.4	-0.00570
+fig1	long-run output change, %	0.6	-0.00855
+fig1	long-run output change, %	0.8	-1.03332
+fig1	long-run output change, %	0.9	-1.78457
+fig1	long-run output change, %	1.0	-2.03707
+fig1	long-run output change, %	1.1	-1.79082
+fig1	long-run output change, %	1.2	-1.03707
+fig1	long-run output change, %	1.4	1.96751
+fig1	long-run output change, %	1.6	6.96072
+fig1	long-run output change, %	1.8	13.96224
+fig1	long-run output change, %	2.0	22.95918
+fig1	shaded band, left edge (alpha)		0.71429
+fig1	shaded band, right edge (alpha)		1.28571
+fig2a	beta 1.5	0	0.23846
+fig2a	beta 1.5	0.5	0.35261
+fig2a	beta 1.5	1	0.46675
+fig2a	beta 1.0	0	0.29286
+fig2a	beta 1.0	0.5	0.29286
+fig2a	beta 1.0	1	0.29286
+fig2a	beta 0.5	0	0.33722
+fig2a	beta 0.5	0.5	0.19548
+fig2a	beta 0.5	1	0.05374
+fig2a	steady-state dot, beta 1.5 (skill)		0.62000
+fig2a	steady-state dot, beta 1.0 (skill)		0.70714
+fig2a	steady-state dot, beta 0.5 (skill)		0.92500
+fig2b	beta 1.5	0	3.29230
+fig2b	beta 1.5	0.5	3.37915
+fig2b	beta 1.5	1	3.46601
+fig2b	beta 1.0	0	2.85714
+fig2b	beta 1.0	0.5	2.85714
+fig2b	beta 1.0	1	2.85714
+fig2b	beta 0.5	0	2.50221
+fig2b	beta 0.5	0.5	2.63615
+fig2b	beta 0.5	1	2.77009
+fig4a	I	0	1.00000
+fig4a	I	2	1.00000
+fig4a	I	5	1.00000
+fig4a	I	10	1.00000
+fig4a	I	20	1.00000
+fig4a	II	0	1.53074
+fig4a	II	2	1.26436
+fig4a	II	5	1.04697
+fig4a	II	10	0.90816
+fig4a	II	20	0.85674
+fig4a	III	0	1.90000
+fig4a	III	2	1.50701
+fig4a	III	5	1.18704
+fig4a	III	10	0.98237
+fig4a	III	20	0.90674
+fig4a	IV	0	2.45000
+fig4a	IV	2	1.86013
+fig4a	IV	5	1.31129
+fig4a	IV	10	1.07066
+fig4a	IV	20	1.05984
+fig4a	V	0	2.50000
+fig4a	V	2	1.98886
+fig4a	V	5	1.57274
+fig4a	V	10	1.30686
+fig4a	V	20	1.20876
+fig4b	I	0	1.00000
+fig4b	I	2	1.00000
+fig4b	I	5	1.00000
+fig4b	I	10	1.00000
+fig4b	I	20	1.00000
+fig4b	II	0	1.00000
+fig4b	II	2	0.73365
+fig4b	II	5	0.51600
+fig4b	II	10	0.37735
+fig4b	II	20	0.32600
+fig4b	IV	0	1.00000
+fig4b	IV	2	0.60744
+fig4b	IV	5	0.29426
+fig4b	IV	10	0.21310
+fig4b	IV	20	0.20947
+fig4b	III and V	0	1.00000
+fig4b	III and V	2	0.60744
+fig4b	III and V	5	0.28678
+fig4b	III and V	10	0.08234
+fig4b	III and V	20	0.00674
+fig4c	I	0	0.00000
+fig4c	I	2	0.00000
+fig4c	I	5	0.00000
+fig4c	I	10	0.00000
+fig4c	I	20	0.00000
+fig4c	II	0	0.67857
+fig4c	II	2	0.67857
+fig4c	II	5	0.67857
+fig4c	II	10	0.67857
+fig4c	II	20	0.67857
+fig4c	IV	0	1.00000
+fig4c	IV	2	0.99992
+fig4c	IV	5	0.92051
+fig4c	IV	10	0.79617
+fig4c	IV	20	0.79055
+fig4c	III and V	0	1.00000
+fig4c	III and V	2	1.00000
+fig4c	III and V	5	1.00000
+fig4c	III and V	10	1.00000
+fig4c	III and V	20	1.00000
+fig5a	I	0	-0.00000
+fig5a	I	2	0.39297
+fig5a	I	5	0.71310
+fig5a	I	10	0.91770
+fig5a	I	20	0.99326
+fig5a	II	0	0.53074
+fig5a	II	2	0.65686
+fig5a	II	5	0.76006
+fig5a	II	10	0.82576
+fig5a	II	20	0.85000
+fig5a	III	0	0.90000
+fig5a	III	2	0.90000
+fig5a	III	5	0.90000
+fig5a	III	10	0.90000
+fig5a	III	20	0.90000
+fig5a	IV	0	0.47195
+fig5a	IV	2	0.88899
+fig5a	IV	5	1.03369
+fig5a	IV	10	1.05867
+fig5a	IV	20	1.05982
+fig5a	V	0	1.20000
+fig5a	V	2	1.20000
+fig5a	V	5	1.20000
+fig5a	V	10	1.20000
+fig5a	V	20	1.20000
+fig5a	delayed	0	-0.00000
+fig5a	delayed	2	0.48612
+fig5a	delayed	5	0.99780
+fig5a	delayed	10	1.04133
+fig5a	delayed	20	1.04213
+fig5b	I	0	0.00000
+fig5b	I	2	0.39305
+fig5b	I	5	0.71332
+fig5b	I	10	0.91768
+fig5b	I	20	0.99326
+fig5b	II	0	0.00000
+fig5b	II	2	0.12615
+fig5b	II	5	0.22929
+fig5b	II	10	0.29482
+fig5b	II	20	0.31926
+fig5b	IV	0	0.00000
+fig5b	IV	2	0.15024
+fig5b	IV	5	0.20036
+fig5b	IV	10	0.20894
+fig5b	IV	20	0.20946
+fig5b	III and V	0	0.00000
+fig5b	III and V	2	0.00000
+fig5b	III and V	5	0.00000
+fig5b	III and V	10	0.00000
+fig5b	III and V	20	0.00000
+fig5b	delayed	0	0.00000
+fig5b	delayed	2	0.38930
+fig5b	delayed	5	0.52616
+fig5b	delayed	10	0.53708
+fig5b	delayed	20	0.53731
+fig5c	I	0	0.00000
+fig5c	I	2	0.00000
+fig5c	I	5	0.00000
+fig5c	I	10	0.00000
+fig5c	I	20	0.00000
+fig5c	II	0	0.67857
+fig5c	II	2	0.67857
+fig5c	II	5	0.67857
+fig5c	II	10	0.67857
+fig5c	II	20	0.67857
+fig5c	IV	0	0.47056
+fig5c	IV	2	0.69977
+fig5c	IV	5	0.77683
+fig5c	IV	10	0.78979
+fig5c	IV	20	0.79054
+fig5c	III and V	0	1.00000
+fig5c	III and V	2	1.00000
+fig5c	III and V	5	1.00000
+fig5c	III and V	10	1.00000
+fig5c	III and V	20	1.00000
+fig5c	delayed	0	0.00000
+fig5c	delayed	2	0.09802
+fig5c	delayed	5	0.43542
+fig5c	delayed	10	0.46217
+fig5c	delayed	20	0.46269
+fig6	firm chooses, %	0.05	1.42365
+fig6	firm chooses, %	0.1	1.11259
+fig6	firm chooses, %	0.15	0.45113
+fig6	firm chooses, %	0.2	-0.33396
+fig6	firm chooses, %	0.25	-1.13886
+fig6	firm chooses, %	0.3	-1.92640
+fig6	firm chooses, %	0.35	-2.66907
+fig6	firm chooses, %	0.4	-3.36179
+fig6	worker chooses, %	0.05	1.42365
+fig6	worker chooses, %	0.1	1.42365
+fig6	worker chooses, %	0.15	1.42365
+fig6	worker chooses, %	0.2	1.42365
+fig6	worker chooses, %	0.25	1.42365
+fig6	worker chooses, %	0.3	1.42365
+fig6	worker chooses, %	0.35	1.42365
+fig6	worker chooses, %	0.4	1.42365
+fig6	break-even dot (firm's rate)		0.17918
+fig7	S0=0.3	0	0.30000
+fig7	S0=0.3	10	0.11211
+fig7	S0=0.3	20	0.04136
+fig7	S0=0.3	30	0.01545
+fig7	S0=0.3	60	0.00127
+fig7	S0=0.3	90	0.00009
+fig7	S0=1.0	0	1.00000
+fig7	S0=1.0	10	0.74311
+fig7	S0=1.0	20	0.46462
+fig7	S0=1.0	30	0.19947
+fig7	S0=1.0	60	0.01012
+fig7	S0=1.0	90	0.00076
+fig7	S0=1.7	0	1.70000
+fig7	S0=1.7	10	1.58840
+fig7	S0=1.7	20	1.45060
+fig7	S0=1.7	30	1.28032
+fig7	S0=1.7	60	0.55239
+fig7	S0=1.7	90	0.03699
+fig7	S0=2.6	0	2.60000
+fig7	S0=2.6	10	2.71560
+fig7	S0=2.6	20	2.85933
+fig7	S0=2.6	30	3.03870
+fig7	S0=2.6	60	3.84684
+fig7	S0=2.6	90	4.84528
+fig7	S0=3.6	0	3.60000
+fig7	S0=3.6	10	3.93263
+fig7	S0=3.6	20	4.30138
+fig7	S0=3.6	30	4.67094
+fig7	S0=3.6	60	4.98299
+fig7	S0=3.6	90	4.99915
+fig7	S0=4.6	0	4.60000
+fig7	S0=4.6	10	4.85109
+fig7	S0=4.6	20	4.94515
+fig7	S0=4.6	30	4.97940
+fig7	S0=4.6	60	4.99876
+fig7	S0=4.6	90	4.99989
+fig7	T	0	2.14286
+fig7	T	10	2.14286
+fig7	T	20	2.14286
+fig7	T	30	2.14286
+fig7	T	60	2.14286
+fig7	T	90	2.14286
+fig3	C0	1.0	0.71429
+fig3	C0	1.1	0.61429
+fig3	C0	1.2	0.51429
+fig3	C0	1.3	0.41429
+fig3	C0	1.4	0.31429
+fig3	C0	1.5	0.21429
+fig3	C1	1.0	0.91429
+fig3	C1	1.1	0.98571
+fig3	C1	1.2	1.05714
+fig3	C1	1.3	1.12857
+fig3	C1	1.4	1.20000
+fig3	C1	1.5	1.27143
+fig3	B	1.3	1.06355
+fig3	B	1.4	0.97024
+fig3	B	1.5	0.87500
+fig3	F	1.0	1.10000
+fig3	F	1.1	1.10000
+fig3	F	1.2	1.10000

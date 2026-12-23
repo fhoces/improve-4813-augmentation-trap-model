@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "code/run_figures.py", line 137, in <module>
+    for r, v in ours(rows):
+  File "code/run_figures.py", line 126, in ours
+    v = float(np.interp(x, usage[S0][0], usage[S0][1]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "numpy/lib/function_base.py", line 1599, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: object of too small depth for desired array
+Wed Dec 23 07:14:06 PST 2026
+75c3101061d5439f0abf986c9364698f775f3ce5b0d78a73bc9a8f9e09381530  code/model.py
+c2312d27e62505047c84b0abc946263f71a1968a37dd46939db38934621393f6  code/run_figures.py
+834832d0d3ebbaaabea6c4355eeea7df7058d9e4c38dbeba105417c6e75c8fb8  output/comparison.tsv
+The first run stopped at Figure 7 (two curves shared one key in a dictionary of the figure script). Figures 1 to 6 had been written by then: first-run-comparison-partial.tsv. The key was changed, nothing else. Second run:
+written output/comparison.tsv
+python3 code/run_figures.py out/figure_readings.tsv output/  3.45s user 2.92s system 189% cpu 3.353 total
+Wed Dec 23 07:14:16 PST 2026
+75c3101061d5439f0abf986c9364698f775f3ce5b0d78a73bc9a8f9e09381530  code/model.py
+20328cda6e623b12cd4ce56102354e9f1519202c50ce971c3fd6b7282e39b366  code/run_figures.py
+576e473a3ffdf442ef06f05416e2809a4bcdf67a7153ac5a6ebab989d37a50dd  output/comparison.tsv
+
+Correction (second check, same day): Figures 1, 2, 4, 5 and 6 and the first curve of Figure 7 had been written when the first run stopped. Figure 3 comes after Figure 7 in the readings file and was first computed in the second run.

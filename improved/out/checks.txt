@@ -1,0 +1,36 @@
+== Tests of the code ==
+passed  T1: Figure 1, solver A against the paper's formulas, 41 values of alpha: largest gap 2.4e-09 points
+passed  T2: Figure 1, solver A against the best constant usage by trial: largest gap 1.5e-05 points
+passed  T3: Figures 4 and 5, solver A against the appendix formulas, 12 paths: largest gap 0.0004
+passed  T4: Figure 2, solver A against the lemma: largest gap 0.0000
+passed  T5: Figure 7, skill from 1.7, grid of 2,000 against 4,000: largest gap 0.0031 (scale 0 to 5)
+passed  T6: threshold T: solver A 2.1437, formula 2.1429, printed 2.14; skill changes direction at one level only
+
+== The match rule (fixed before the first run) ==
+    alpha 0.2: 0.01 / 0.00; alpha 0.4: 0.02 / 0.00; alpha 0.6: 0.02 / 0.00; alpha 0.8: 0.19 / 0.18; alpha 0.9: 0.87 / 0.86; alpha 1.0: 2.05 / 2.04; alpha 1.1: 3.72 / 3.72; alpha 1.2: 5.90 / 5.90; alpha 1.4: 11.76 / 11.76; alpha 1.6: 19.62 / 19.61; alpha 1.8: 29.48 / 29.47; alpha 2.0: 41.33 / 41.33
+passed  M1: Figure 1, lifetime output change, % (authors / ours): 12 of 12, largest gap 0.023 points
+    alpha 0.2: -0.00 / 0.00; alpha 0.4: -0.01 / 0.00; alpha 0.6: -0.01 / 0.00; alpha 0.8: -1.03 / -1.04; alpha 0.9: -1.78 / -1.79; alpha 1.0: -2.04 / -2.04; alpha 1.1: -1.79 / -1.79; alpha 1.2: -1.04 / -1.04; alpha 1.4: 1.97 / 1.96; alpha 1.6: 6.96 / 6.96; alpha 1.8: 13.96 / 13.96; alpha 2.0: 22.96 / 22.96
+passed  M2: Figure 1, long-run output change, % (authors / ours): 12 of 12, largest gap 0.009 points
+passed  M3: band (authors / ours): 0.7143 / 0.7144; 1.2857 / 1.2857
+passed  M4: Proposition 1 at 200 random sets: 1000 points inside, 200 below, 81 above; 0 against it (the full-use bound is the smaller one in 115 sets)
+
+== Beside the rule: the other figures ==
+    fig2a: 12 of 12 points, largest gap 0.0000
+    fig2b: 9 of 9 points, largest gap 0.0000
+    fig3: 18 of 18 points, largest gap 0.0001
+    fig4a: 25 of 25 points, largest gap 0.0006
+    fig4b: 20 of 20 points, largest gap 0.0009
+    fig4c: 20 of 20 points, largest gap 0.0005
+    fig5a: 30 of 30 points, largest gap 0.0011
+    fig5b: 25 of 25 points, largest gap 0.0007
+    fig5c: 25 of 25 points, largest gap 0.0012
+    fig6: 17 of 17 points, largest gap 0.0034
+    fig7: 42 of 42 points, largest gap 0.0075
+    start of the trap (printed 0.18): dot 0.1792, ours 0.1792
+
+== Can the rule fail? The same rule with one parameter of Figure 1 changed by a tenth ==
+    kappa 0.275: 12 of 24 points pass
+    delta 0.11: 11 of 24 points pass
+    gamma 1.1: 10 of 24 points pass
+
+Tests: all passed | Match rule: holds

@@ -1,0 +1,33 @@
+== 1. Another solver, Equations 1, 3 and 4 only: this solver / model.py / authors' figure ==
+    Figure 1, lifetime output change, alpha 0.6: -0.0000 / 0.0000 / 0.0232
+    Figure 1, long-run output change, alpha 0.6: 0.0000 / 0.0000 / -0.0086
+    Figure 1, lifetime output change, alpha 0.8: 0.1837 / 0.1837 / 0.1913
+    Figure 1, long-run output change, alpha 0.8: -1.0408 / -1.0408 / -1.0333
+    Figure 1, lifetime output change, alpha 1.0: 2.0408 / 2.0408 / 2.0455
+    Figure 1, long-run output change, alpha 1.0: -2.0408 / -2.0408 / -2.0371
+    Figure 1, lifetime output change, alpha 1.2: 5.8980 / 5.8980 / 5.9039
+    Figure 1, long-run output change, alpha 1.2: -1.0408 / -1.0408 / -1.0371
+    Figure 1, lifetime output change, alpha 1.4: 11.7551 / 11.7551 / 11.7580
+    Figure 1, long-run output change, alpha 1.4: 1.9592 / 1.9592 / 1.9675
+    Figure 1, lifetime output change, alpha 2.0: 41.3265 / 41.3265 / 41.3265
+    Figure 1, long-run output change, alpha 2.0: 22.9592 / 22.9592 / 22.9592
+    Figure 4b, IV, skill: t 0: 1.000 / 1.000 / 1.000; t 2: 0.607 / 0.607 / 0.607; t 5: 0.294 / 0.294 / 0.294; t 10: 0.213 / 0.213 / 0.213; t 20: 0.209 / 0.209 / 0.209
+    Figure 5b, delayed, skill: t 0: 0.000 / 0.000 / 0.000; t 2: 0.390 / 0.390 / 0.389; t 5: 0.526 / 0.526 / 0.526; t 10: 0.537 / 0.537 / 0.537; t 20: 0.537 / 0.537 / 0.537
+    Figure 7, S0=1.0, skill: t 0: 1.000 / 1.000 / 1.000; t 10: 0.744 / 0.743 / 0.743; t 20: 0.462 / 0.461 / 0.465; t 30: 0.199 / 0.198 / 0.199; t 60: 0.010 / 0.010 / 0.010; t 90: 0.000 / 0.000 / 0.001
+    Figure 7, S0=2.6, skill: t 0: 2.600 / 2.600 / 2.600; t 10: 2.715 / 2.716 / 2.716; t 20: 2.859 / 2.861 / 2.859; t 30: 3.038 / 3.041 / 3.039; t 60: 3.846 / 3.854 / 3.847; t 90: 4.846 / 4.850 / 4.845
+    Figure 7, either side of T: from 2.10 skill is 1.815 at t = 90; from 2.20 it is 2.580
+
+== 2. Readings of Figure 1 that pass the match rule with one parameter changed (of 24) ==
+    +10%: gamma 10, kappa 12, delta 11
+    -10%: gamma 8, kappa 10, delta 11
+    +5%: gamma 13, kappa 15, delta 15
+    -5%: gamma 12, kappa 15, delta 14
+    +2%: gamma 24, kappa 24, delta 24
+    -2%: gamma 24, kappa 24, delta 24
+    Readings that pass whichever parameter moves by a tenth: 7 (lifetime at alpha 0.2; lifetime at alpha 0.4; lifetime at alpha 0.6; lifetime at alpha 0.8; long-run at alpha 0.2; long-run at alpha 0.4; long-run at alpha 0.6)
+
+== 3. Figure 1 at the points stored in the authors' drawing ==
+    lifetime output: 35 points, largest gap 0.00002 percentage points
+    long-run output: 37 points, largest gap 0.00002 percentage points
+
+Second check: all agree
