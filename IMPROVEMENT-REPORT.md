@@ -5,8 +5,8 @@
 | Study | The Augmentation Trap: AI Productivity and the Cost of Cognitive Offloading |
 | Authors | Michael Caosun and Sinan Aral, 2026 |
 | Version used | arXiv 2604.03501 version 7, 9 December 2026, https://arxiv.org/abs/2604.03501v7 |
-| Census score before | 3 of 7: a theoretical model stated in full, with no estimate of its own; no code published |
-| Census score after | 6 of 7: our code, run on the printed parameters, gives the authors' curves in Figure 1, the figure of the main output, which is itself in words. Marks "our code", "parameters as printed", "matched on the authors' figure" |
+| Census score before | 2 of 6: a theoretical model stated in full, with no estimate of its own; no code published |
+| Census score after | 5 of 6: our code, run on the printed parameters, gives the authors' curves in Figure 1, the figure of the main output, which is itself in words. Marks "our code", "parameters as printed", "matched on the authors' figure" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (searches, plan, code, checks, report; a second agent on the same model repeated the checks and corrected the report), under the census project's improvement protocol |
 | Cost | 3.96 dollars at API list prices: 2.11 for the searches, the code and its checks and 1.85 for the second check and this repository |
