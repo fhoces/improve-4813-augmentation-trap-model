@@ -102,3 +102,7 @@ the curves to a second file, which is not in this repository; with that file as 
 ## 9. Files
 The authors published no code. `improved/code/` holds the programs, `improved/output/` the comparison and the drawing, `improved/out/` the
 figure readings, the choices, the record of the first run and the checks of both agents, `improved/inputs/SOURCES.tsv` the address of the paper's source.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
