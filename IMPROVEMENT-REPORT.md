@@ -6,7 +6,7 @@
 | Authors | Michael Caosun and Sinan Aral, 2026 |
 | Version used | arXiv 2604.03501 version 7, 9 December 2026, https://arxiv.org/abs/2604.03501v7 |
 | Census score before | 2 of 6: a theoretical model stated in full, with no estimate of its own; no code published |
-| Census score after | 5 of 6: our code, run on the printed parameters, gives the authors' curves in Figure 1, the figure of the main output, which is itself in words. Marks "our code", "parameters as printed", "matched on the authors' figure" |
+| Census score after | 6 of 6 since 31 December 2026: a model written from the paper that needs no data and gives the authors' results on their printed settings gets level 6. Before that date: 5 of 6: our code, run on the printed parameters, gives the authors' curves in Figure 1, the figure of the main output, which is itself in words. Marks "our code", "parameters as printed", "matched on the authors' figure" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (searches, plan, code, checks, report; a second agent on the same model repeated the checks and corrected the report), under the census project's improvement protocol |
 | Cost | 3.96 dollars at API list prices: 2.11 for the searches, the code and its checks and 1.85 for the second check and this repository |
@@ -106,3 +106,9 @@ figure readings, the choices, the record of the first run and the checks of both
 ## Note of 29 December 2026: the 10 percent match rule
 
 On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
+
+## Note of 31 December 2026: the level of the study
+
+Some levels of the census changed on this date, after a second assessment of its studies. Nothing in the code or the results of this repository changed. The level with this improvement went from 5 to 6: a model written from the paper that needs no data and gives the authors' results on their printed settings now gets level 6. The match is still an easy one, for the two reasons in section 1.
+
+31 December 2026: as published 2 of 6, unchanged; with this improvement 5 to 6 of 6.
